@@ -61,7 +61,6 @@ Gosto de construir produtos de ponta a ponta: do banco de dados à interface, se
 <a href="https://github.com/allandeyvsonn/bsc-zentrix"><img width="32%" src="./assets/bsc-zentrix.svg" alt="bsc-zentrix" /></a>
 <a href="https://github.com/allandeyvsonn/projeto-resolver-racha"><img width="32%" src="./assets/projeto-resolver-racha.svg" alt="projeto-resolver-racha" /></a>
 
-<a href="https://odonto-excellence.pages.dev/"><img src="https://img.shields.io/badge/Odonto_Excellence-Ver_online-161b22?style=for-the-badge&logo=cloudflarepages&logoColor=58a6ff&labelColor=161b22&color=1f6feb" alt="Odonto Excellence online" /></a>
 
 </div>
 
